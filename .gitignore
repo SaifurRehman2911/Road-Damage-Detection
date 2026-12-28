@@ -34,3 +34,5 @@ data/manual_review/*.zip
 results/runs/
 results/exports/
 results/ultralytics_runs/
+models/pretrained/
+models/trained/*.pt
