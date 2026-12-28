@@ -1,0 +1,7 @@
+model,format,imgsz,size_MB,latency_ms,fps,rss_ram_MB
+FINAL_yolov8s_seed42,PyTorch_GPU,640,21.45,31.96,31.29,4502.0
+FINAL_yolov8s_seed42,PyTorch_CPU,640,21.45,148.12,6.75,4483.4
+FINAL_yolov8s_seed42,NCNN_Edge,640,42.56,,,
+M_yolo12n,PyTorch_GPU,640,5.27,30.51,32.77,4751.3
+M_yolo12n,PyTorch_CPU,640,5.27,88.66,11.28,4751.8
+M_yolo12n,NCNN_Edge,640,9.95,,,

@@ -1,0 +1,70 @@
+{
+  "model": "yolov8s.pt",
+  "extra_args": {
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "cos_lr": true
+  },
+  "epochs": 35,
+  "opt_conf": 0.25,
+  "opt_iou": 0.5,
+  "val_mean_mAP50": 0.7097,
+  "val_std_mAP50": 0.0056,
+  "val_mean_mAP50_95": 0.391,
+  "val_std_mAP50_95": 0.0067,
+  "val_wbf_metrics": {
+    "conf_thresh": 0.25,
+    "mAP50": 0.739,
+    "mAP50_95": 0.4175,
+    "precision": 0.7712,
+    "recall": 0.7732,
+    "f1": 0.7722,
+    "per_class": {
+      "pothole": {
+        "gt_boxes": 57,
+        "tp": 30,
+        "fp": 32,
+        "fn": 27,
+        "precision": 0.4839,
+        "recall": 0.5263,
+        "f1": 0.5042,
+        "ap50": 0.4745,
+        "ap50_95": 0.2177
+      },
+      "severe_pothole": {
+        "gt_boxes": 263,
+        "tp": 170,
+        "fp": 81,
+        "fn": 93,
+        "precision": 0.6773,
+        "recall": 0.6464,
+        "f1": 0.6615,
+        "ap50": 0.6788,
+        "ap50_95": 0.3316
+      },
+      "speed_breaker": {
+        "gt_boxes": 198,
+        "tp": 192,
+        "fp": 6,
+        "fn": 6,
+        "precision": 0.9697,
+        "recall": 0.9697,
+        "f1": 0.9697,
+        "ap50": 0.9673,
+        "ap50_95": 0.5986
+      },
+      "unpaved_road": {
+        "gt_boxes": 236,
+        "tp": 191,
+        "fp": 54,
+        "fn": 45,
+        "precision": 0.7796,
+        "recall": 0.8093,
+        "f1": 0.7942,
+        "ap50": 0.8356,
+        "ap50_95": 0.5223
+      }
+    }
+  },
+  "wbf_beats_mean_seed_on_val": true
+}

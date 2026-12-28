@@ -1,0 +1,10 @@
+condition,usable_count,dimension
+day,1636,lighting
+bright_glare,117,lighting
+dusk_lowlight,27,lighting
+dry_clear,1521,weather
+wet_reflective,224,weather
+hazy_dusty,35,weather
+urban_street,1445,road_type
+highway,288,road_type
+rural_unpaved,47,road_type

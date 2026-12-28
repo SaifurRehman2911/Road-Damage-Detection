@@ -1,0 +1,3139 @@
+[
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_343f10efeec5.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_bf1e1a04e3e3.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_9372ef237c3f.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_2db1ebf27b5f.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_225c15a79421.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_747d47409e0b.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_d2cf90625f38.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_0f2b6481d982.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_ed6fcb1ddb4e.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_1497fa48e7d7.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_fd734fc66d80.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_8762a1cf63eb.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_6f2f6f803d96.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_88f147b8a88c.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_f8ece0640bc6.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_10834198d8f1.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_1e32fab4c0e7.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_a98d30d60052.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_925e1b70f5a7.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_d28930e65c5d.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_a49edd86a6cd.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_142e9f9d683f.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_1f8309eb698b.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_ba3551e96497.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_9670aa8ffc34.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_8db1c456471c.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_76e88312e781.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_6b88fd2c25db.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_57dfcf358a43.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_05ff470a2be5.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_6c628540b0be.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_75657cc804c4.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_8a0fc3a7afd3.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_3a1cc469cb54.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b9d03b00b26c.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_dde3c005d80e.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_d380b453b7bd.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_223a36fb1d31.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_1d8593ffc5ef.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_3c6406bd64ee.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_e62b502a654e.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_529146f1e407.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_dae209277cd0.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_bfe17e214a3b.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_efe6b96be702.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_1921b10eb362.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_8a9d7d165ce6.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_8504c59a272f.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_6a140a81b2c9.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_74446d9d0001.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_1084e7d95f6b.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_a05c6469bfdf.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b693ba1aeb1d.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_91246517f07b.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_6e94c246825d.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_0dfc55968976.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_948f871fa43e.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_f176b69235a8.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_a91b1df2065e.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_cd46a804f952.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_7bed0ac3cb44.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_446f41ba43e5.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_49a9d0f2b739.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_fe4f3c0b1303.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_9d2f97f48b19.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_f5b731a28823.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_e84f216cf81f.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_0c3bb43e7560.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_a5e8a8ec5f25.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_9532262b2c0a.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_21e9f34a6cde.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_675ff820d4a6.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_066f76b9a5d4.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_affe7f11d829.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_fda22be8f4bd.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_0e608ad96003.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b5399df45cb9.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_c4bbf6a81702.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_a8626be7ccaf.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_c67d8846c10b.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_3f46506c0b07.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_4a9e9d4f0fbf.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_2bf12fffaa96.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_1f5dca1186ca.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_ee0a4900019c.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_a9c4b951d1b2.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_7eb5f5421314.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_a67108bc11b5.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_d154e748c4f3.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_55f7fa9458ec.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_0688adc23571.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_d70d535f9e91.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b5654b4dd49b.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_9cae420c8fcb.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_3916e5d3e5bd.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b00d780ff202.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_19b59df48c3d.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_3bc592f6b156.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_9fa8cc3c49f0.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b8ea30eb8a35.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_7f05a0a626ea.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_afc5ad1edb1d.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_0b4402ed8335.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_7ef07522fecf.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_4a3521d7119e.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_94ae54cc7784.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_a2696e31904a.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_4bd2c4d0b7ab.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_e9bade855577.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b8e2c75439fa.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_a1e58348ad93.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_5b5cd2e13dd4.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_0459b8cae871.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_08a08fc90bee.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_6785601d1a59.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": [
+          {
+            "id": "pred_114_0",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1280,
+            "original_height": 720,
+            "score": 0.2533,
+            "value": {
+              "x": 16.181,
+              "y": 72.22,
+              "width": 20.71,
+              "height": 22.501,
+              "rotation": 0,
+              "rectanglelabels": [
+                "crack"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_3b1892f07156.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_2c12057ed32e.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_2509b0611fb0.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_d2cad2203365.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b5b27bc42d98.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": [
+          {
+            "id": "pred_119_0",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1280,
+            "original_height": 720,
+            "score": 0.3989,
+            "value": {
+              "x": 48.87,
+              "y": 76.541,
+              "width": 3.964,
+              "height": 3.515,
+              "rotation": 0,
+              "rectanglelabels": [
+                "pothole"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_6c6b7c526465.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_e792102029b2.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_c782cf167350.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_90117fe13c97.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_c787b5e09c78.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_55d9de435a76.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_de1d434600c3.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_68a7b4f987c3.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b741a24ecb15.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": [
+          {
+            "id": "pred_128_0",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1280,
+            "original_height": 720,
+            "score": 0.2879,
+            "value": {
+              "x": 88.135,
+              "y": 71.069,
+              "width": 3.708,
+              "height": 3.171,
+              "rotation": 0,
+              "rectanglelabels": [
+                "pothole"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_36618f2b0728.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_97c9da14857b.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_a99545ca2143.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_56d384ec71ae.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_11ce627b5a7f.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_85d35ac649e5.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_557781ba9b28.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_9a36e98b0314.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_16db749b5e6a.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": [
+          {
+            "id": "pred_137_0",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1280,
+            "original_height": 720,
+            "score": 0.2634,
+            "value": {
+              "x": 42.911,
+              "y": 80.04,
+              "width": 57.089,
+              "height": 19.96,
+              "rotation": 0,
+              "rectanglelabels": [
+                "severe_pothole"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_2a5101e05260.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_44c31679af06.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b159673aebce.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b1a62a66512e.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_52dc43ea473d.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b48a98966d0d.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b9b0cd9d3494.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_5e4c2b25c2d9.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_0c5472633dfe.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_c49038ecba13.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_43092a18fe7b.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_c28056e8ed67.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_8c825b3e1589.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_04824f2d5968.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": [
+          {
+            "id": "pred_151_0",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1280,
+            "original_height": 720,
+            "score": 0.3162,
+            "value": {
+              "x": 43.919,
+              "y": 84.764,
+              "width": 5.253,
+              "height": 13.76,
+              "rotation": 0,
+              "rectanglelabels": [
+                "crack"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_718984c848a2.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_eb2bd1837a73.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_dbd55660f778.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_f4b1ef00497f.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_8e3b1b8f2fb1.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_1db0dac21368.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_ed93dad367ac.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_ff8a9fc022ea.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_681dfed8c2f6.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_26d2df7c1295.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_ec1ec6b93b1c.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_d5f437d29af1.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_21cd983e64ae.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_fdd4ce9f675f.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_aa8aded96765.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_cabc05ee05f3.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": [
+          {
+            "id": "pred_167_0",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1280,
+            "original_height": 720,
+            "score": 0.2526,
+            "value": {
+              "x": 79.361,
+              "y": 74.106,
+              "width": 20.568,
+              "height": 25.529,
+              "rotation": 0,
+              "rectanglelabels": [
+                "crack"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_414da0957749.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_4cf73cc2c4ce.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_a2cf74e24ed3.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_8607762f6ae8.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_d59db7fcb516.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b7b0bb4cf759.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_96842a84cba9.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_e8bcb5fb7cdc.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_dbfcca51d83f.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_ce6123912cfe.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_fe57015b244f.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_4b27a8ab9a21.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_655ec39b74eb.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_f843c92f3e99.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_3bb63ddd5ed0.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_7e9bf03a5235.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b27336bd96e5.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_fc763bc9c81d.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_5eacadfd3cff.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_7c2cc7ef3712.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_74e4495d449f.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_372b10ce5cdf.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_5b2ec4da9db5.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": [
+          {
+            "id": "pred_190_0",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1280,
+            "original_height": 720,
+            "score": 0.2644,
+            "value": {
+              "x": 22.447,
+              "y": 0.756,
+              "width": 6.165,
+              "height": 15.757,
+              "rotation": 0,
+              "rectanglelabels": [
+                "crack"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_0ac6caaaae23.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_ad141c8aa049.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_fa9441393a84.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_5b0f0c9fdcb6.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_dad3f839a5dc.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_2bbec7eee1a8.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_ac669fd8e28e.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_e8f2ac379c7c.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_f3014a496df2.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_629b68dc0a4a.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_a3d59f6a1a85.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_f66663a3236d.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_0c1f201bac0a.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_a9d2222dae0d.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_cbd476b38593.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_f636f5717a20.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": [
+          {
+            "id": "pred_206_0",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1280,
+            "original_height": 720,
+            "score": 0.2834,
+            "value": {
+              "x": 54.251,
+              "y": 71.511,
+              "width": 9.458,
+              "height": 11.937,
+              "rotation": 0,
+              "rectanglelabels": [
+                "pothole"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b606894082bf.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_aadb33a8638d.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_5f7ebf422eba.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_3f11cfbffc05.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_6f629abaf4ab.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_ef7c520b8a53.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_04e038030adf.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_d1e243f74653.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_97b648cb20d1.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b79a1184f5a3.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_50d5520e35c3.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_2671f8f152e2.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_6bcdcb6415ab.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_c4fa62e05a9b.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_599bba0678a0.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_6e6439ee0986.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_e50798fc81e8.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_46f1adfeed3e.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_4fe403ffe6eb.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_c6af712f00f7.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_01ab4ed34e54.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_63d33d6cb1ed.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_eb0a112b0ac3.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_f2e6d521cba1.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_7364edb2738b.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_c1e9385c4fae.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_555e7863eecd.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_4820bfa142c6.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_975dcec8a5c0.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_2e169ddf5a95.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_42b21be1e186.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_4865e07782db.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_d63ab59216a2.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_1d91aaf4e9c2.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_d525d863cba1.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_3db150cee6dc.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_03c84f729692.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_4728900cb445.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_acf5b016d985.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_39b6fb0ef17a.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b9ae45f07cf8.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b66eb6c7461e.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_d31910e67a28.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_15b7e4ceea36.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_edd4c02e2ecb.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_940a816ba016.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_dfd263780141.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_bbd75b35fba4.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_060bb1d62b2f.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": [
+          {
+            "id": "pred_255_0",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1280,
+            "original_height": 720,
+            "score": 0.5811,
+            "value": {
+              "x": 39.48,
+              "y": 76.262,
+              "width": 47.927,
+              "height": 21.356,
+              "rotation": 0,
+              "rectanglelabels": [
+                "crack"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_efed6b2f1987.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_b214955e2fed.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_05b7ce9525ea.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_55c74eea43bf.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_fd868a09dbf7.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": [
+          {
+            "id": "pred_260_0",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1280,
+            "original_height": 720,
+            "score": 0.8728,
+            "value": {
+              "x": 36.229,
+              "y": 73.232,
+              "width": 63.771,
+              "height": 25.982,
+              "rotation": 0,
+              "rectanglelabels": [
+                "crack"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_0e726bf6d7ac.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_63fb32a1437c.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_0be8c7d8ffa7.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_d206cd18a635.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_93fe4c0b239a.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=data/dataset/images/test/kartaview_c4965892970b.jpg"
+    },
+    "predictions": [
+      {
+        "model_version": "rdd2022_yolo12s_prefill",
+        "result": []
+      }
+    ]
+  }
+]

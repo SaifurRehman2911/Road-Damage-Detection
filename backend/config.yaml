@@ -1,0 +1,79 @@
+# RoadWatch PK — Central Configuration (Single Source of Truth)
+app:
+  name: "RoadWatch PK"
+  version: "2.0.0"
+  model_date: "2026-12-17"
+  default_model_mode: "accurate"   # "accurate" (FINAL_yolov8s_seed42) | "fast" (M_yolo12n)
+
+models:
+  accurate:
+    id: "FINAL_yolov8s_seed42"
+    display_name: "YOLOv8s (FINAL v2, seed 42)"
+    onnx_path: "../models/trained/FINAL_yolov8s_seed42.onnx"
+    pt_path: "../models/trained/FINAL_yolov8s_seed42.pt"
+    reported_test_map50: 0.6625
+    reported_pothole_ap50: 0.3327
+    reported_severe_pothole_ap50: 0.6368
+    reported_speed_breaker_ap50: 0.9654
+    reported_unpaved_road_ap50: 0.7150
+  fast:
+    id: "M_yolo12n"
+    display_name: "YOLOv12n Fast Mode (5.3 MB)"
+    onnx_path: "../models/trained/M_yolo12n.onnx"
+    pt_path: "../models/trained/M_yolo12n.pt"
+    reported_test_map50: 0.6309
+    reported_pothole_ap50: 0.2463
+    reported_severe_pothole_ap50: 0.6132
+    reported_speed_breaker_ap50: 0.9244
+    reported_unpaved_road_ap50: 0.7398
+
+inference:
+  imgsz: 640
+  conf_threshold: 0.25
+  nms_iou_threshold: 0.50
+  max_detections: 100
+  intra_op_threads: 8       # Optimal on Intel i7-1355U (255 ms median vs 444 ms at 12 threads)
+  inter_op_threads: 1
+  worker_threads: 2
+  analysis_cache_ttl_sec: 900
+  analysis_cache_max_items: 128
+
+classes:
+  0: "pothole"
+  1: "severe_pothole"
+  2: "speed_breaker"
+  3: "unpaved_road"
+
+# Reconciled Severity Rules (ANNOTATION_GUIDE.md Sec 2 & Sec 6.3)
+# Pothole detections (class 0 or 1) get mild / moderate / severe;
+# speed_breaker & unpaved_road get type labels only (severity = null).
+severity:
+  mild_max_area: 0.010
+  severe_min_area: 0.035
+  severe_min_width: 0.25
+  severe_fg_min_yc: 0.55
+  severe_fg_min_area: 0.025
+
+dedup:
+  radius_meters: 25.0
+
+uploads:
+  max_bytes: 10485760       # 10 MB
+  allowed_mimes:
+    - "image/jpeg"
+    - "image/png"
+    - "image/webp"
+  max_stored_long_edge: 1280
+  thumbnail_long_edge: 320
+  jpeg_quality: 82
+
+privacy:
+  yunet_model_path: "../models/privacy/face_detection_yunet_2023mar.onnx"
+  face_score_threshold: 0.55
+  blur_pad_ratio: 0.15
+  blur_kernel: 51
+
+rate_limit:
+  analyze_per_minute: 30
+  submit_per_minute: 60
+  general_per_minute: 180

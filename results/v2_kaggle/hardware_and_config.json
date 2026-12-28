@@ -1,0 +1,56 @@
+{
+  "hardware": {
+    "is_kaggle": true,
+    "python": "3.13.16",
+    "pytorch": "2.11.0+cu130",
+    "ultralytics": "8.4.239",
+    "cuda_available": true,
+    "gpu_count": 2,
+    "gpu_name": "Tesla T4",
+    "gpu_vram_gb": 14.56,
+    "cpu_count": 4,
+    "ram_total_gb": 31.35
+  },
+  "config": {
+    "target_classes": [
+      "pothole",
+      "severe_pothole",
+      "speed_breaker",
+      "unpaved_road"
+    ],
+    "fallback_raw_class_map": {
+      "0": "speed_breaker",
+      "1": "pothole",
+      "2": "unpaved_road"
+    },
+    "manual_raw_class_override": null,
+    "severe_area_thresh": 0.035,
+    "severe_width_thresh": 0.25,
+    "severe_fg_yc_thresh": 0.55,
+    "severe_fg_area_thresh": 0.025,
+    "exact_dup_hamming": 2,
+    "cluster_hamming": 8,
+    "split_ratios": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "epochs_ablation": 25,
+    "patience_ablation": 8,
+    "epochs_final": 40,
+    "patience_final": 12,
+    "batch_640": 16,
+    "batch_800": 8,
+    "workers": 2,
+    "seeds": [
+      42,
+      123,
+      2025
+    ],
+    "run_rtdetr": true,
+    "run_sahi_val": true,
+    "run_tta_val": true,
+    "bootstrap_iters": 1000,
+    "device": 0
+  }
+}

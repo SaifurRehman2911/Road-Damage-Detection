@@ -1,0 +1,6 @@
+,pothole,severe_pothole,speed_breaker,unpaved_road,background
+pothole,18,10,0,0,40
+severe_pothole,5,167,1,11,84
+speed_breaker,0,0,194,0,8
+unpaved_road,0,13,1,157,57
+background,23,92,16,40,0

@@ -1,0 +1,5 @@
+,pothole,severe_pothole,crack,background
+pothole,0,0,0,20
+severe_pothole,0,0,0,6
+crack,0,0,1,7
+background,0,2,14,0

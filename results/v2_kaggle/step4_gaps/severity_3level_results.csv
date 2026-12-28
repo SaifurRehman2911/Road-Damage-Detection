@@ -1,0 +1,4 @@
+severity,gt_boxes,tp,fp,fn,precision,recall,f1,ap50,ap50_95
+mild_pothole,3,1,2,2,0.3333,0.3333,0.3333,0.3366,0.0337
+moderate_pothole,65,21,27,44,0.4375,0.3231,0.3717,0.3358,0.1494
+severe_pothole,268,170,107,98,0.6137,0.6343,0.6239,0.6314,0.319

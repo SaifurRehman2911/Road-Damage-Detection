@@ -1,0 +1,20 @@
+{
+  "train": {
+    "images": 1245,
+    "pct": 69.94,
+    "unique_groups": 117,
+    "unique_cities": 25
+  },
+  "val": {
+    "images": 268,
+    "pct": 15.06,
+    "unique_groups": 24,
+    "unique_cities": 23
+  },
+  "test": {
+    "images": 267,
+    "pct": 15.0,
+    "unique_groups": 23,
+    "unique_cities": 21
+  }
+}

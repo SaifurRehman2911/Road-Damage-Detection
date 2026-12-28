@@ -1,0 +1,16 @@
+{
+  "total_raw": 1850,
+  "passed_quality": 1801,
+  "phash_hamming_threshold": 8,
+  "multi_member_dup_groups": 8,
+  "near_duplicates_removed": 21,
+  "kept_pre_privacy": 1780,
+  "reject_breakdown": {
+    "blurry_laplacian": 36,
+    "too_dark": 12,
+    "overexposed_glare": 1,
+    "near_duplicate_phash": 21
+  },
+  "pairs_below_threshold": 25,
+  "total_pairs_checked": 1620900
+}

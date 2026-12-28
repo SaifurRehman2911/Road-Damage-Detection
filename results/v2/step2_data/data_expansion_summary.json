@@ -1,0 +1,16 @@
+{
+  "extra_pakistani_kartaview": {
+    "usable_added": 1000,
+    "newly_accepted": 1000,
+    "rejected_stats": {
+      "download_fail": 0,
+      "blur": 24,
+      "exposure": 7,
+      "non_road": 0,
+      "cabin": 109,
+      "duplicate": 6
+    },
+    "faces_blurred": 137,
+    "plates_blurred": 363
+  }
+}

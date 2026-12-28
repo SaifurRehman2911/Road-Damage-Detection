@@ -1,0 +1,7 @@
+model,params_M,size_MB,gpu_ms,gpu_FPS,val_mAP50,val_mAP50_95,val_P,val_R,val_F1,best_pt
+M_yolo12n,2.58,5.27,31.16,32.1,0.6778,0.3821,0.7047,0.6963,0.7005,/kaggle/working/runs_v2/M_yolo12n/weights/best.pt
+M_yolo12s,9.25,18.03,30.25,33.1,0.6743,0.3776,0.732,0.6883,0.7095,/kaggle/working/runs_v2/A0_baseline_640/weights/best.pt
+M_yolo12m,20.14,38.86,35.11,28.5,0.6185,0.3464,0.6954,0.6419,0.6676,/kaggle/working/runs_v2/M_yolo12m/weights/best.pt
+M_yolo11s,9.43,18.27,24.6,40.6,0.6822,0.3728,0.7196,0.7149,0.7172,/kaggle/working/runs_v2/M_yolo11s/weights/best.pt
+M_yolov8s,11.14,21.45,27.54,36.3,0.7019,0.3967,0.713,0.748,0.7301,/kaggle/working/runs_v2/M_yolov8s/weights/best.pt
+M_rtdetr_l,32.81,63.16,77.88,12.8,0.6898,0.4064,0.3923,0.87,0.5408,/kaggle/working/runs_v2/M_rtdetr_l/weights/best.pt

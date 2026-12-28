@@ -1,0 +1,6 @@
+slice,num_images,gt_boxes,precision,recall,f1,mAP50,mAP50_95
+all_test,267,34.0,0.0588,0.0294,0.0392,0.0515,0.0257
+small_potholes,6,7.0,0.0,0.0,0.0,0.0213,0.0063
+clustered_damage_ge3,0,,,,,,
+heavy_shadows,63,3.0,0.0,0.0,0.0,0.0006,0.0001
+strong_lane_markings,114,17.0,0.1,0.0588,0.0741,0.0578,0.0288

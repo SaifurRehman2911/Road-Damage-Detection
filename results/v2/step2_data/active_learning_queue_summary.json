@@ -1,0 +1,16 @@
+{
+  "val_tiers": {
+    "T3_FAST_BG_CHECK": 173,
+    "T1_DETECTED_OR_SILVER": 56,
+    "T2_ACTIVE_UNCERTAIN": 39
+  },
+  "test_tiers": {
+    "T3_FAST_BG_CHECK": 186,
+    "T2_ACTIVE_UNCERTAIN": 42,
+    "T1_DETECTED_OR_SILVER": 39
+  },
+  "iaa_10pct_counts": {
+    "val": 27,
+    "test": 27
+  }
+}

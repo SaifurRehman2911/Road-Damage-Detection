@@ -1,0 +1,66 @@
+{
+  "run_name": "GAP3_dataeff_50pct_seed42",
+  "weights_init": "yolo12s.pt",
+  "best_pt": "/kaggle/working/runs_v2/GAP3_dataeff_50pct_seed42/weights/best.pt",
+  "imgsz": 640,
+  "epochs": 25,
+  "seed": 42,
+  "train_minutes": 13.4,
+  "params_M": 9.25,
+  "size_mb": 18.03,
+  "extra_args": {},
+  "val_metrics": {
+    "conf_thresh": 0.25,
+    "mAP50": 0.5797,
+    "mAP50_95": 0.2906,
+    "precision": 0.6877,
+    "recall": 0.5928,
+    "f1": 0.6368,
+    "per_class": {
+      "pothole": {
+        "gt_boxes": 57,
+        "tp": 19,
+        "fp": 45,
+        "fn": 38,
+        "precision": 0.2969,
+        "recall": 0.3333,
+        "f1": 0.314,
+        "ap50": 0.2735,
+        "ap50_95": 0.1372
+      },
+      "severe_pothole": {
+        "gt_boxes": 263,
+        "tp": 103,
+        "fp": 72,
+        "fn": 160,
+        "precision": 0.5886,
+        "recall": 0.3916,
+        "f1": 0.4703,
+        "ap50": 0.4419,
+        "ap50_95": 0.1692
+      },
+      "speed_breaker": {
+        "gt_boxes": 198,
+        "tp": 176,
+        "fp": 29,
+        "fn": 22,
+        "precision": 0.8585,
+        "recall": 0.8889,
+        "f1": 0.8734,
+        "ap50": 0.8936,
+        "ap50_95": 0.4773
+      },
+      "unpaved_road": {
+        "gt_boxes": 236,
+        "tp": 149,
+        "fp": 57,
+        "fn": 87,
+        "precision": 0.7233,
+        "recall": 0.6314,
+        "f1": 0.6742,
+        "ap50": 0.7098,
+        "ap50_95": 0.3788
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pretrained_weights": "E:\\DS\\5th Semester\\Projects\\ML\\Project\\models\\yolo12s_RDD2022_best.pt",
+  "chosen_conf_threshold": 0.25,
+  "train_images": 1245,
+  "train_positive_images": 59,
+  "train_background_images": 1186,
+  "train_pseudo_boxes": {
+    "pothole": 18,
+    "severe_pothole": 4,
+    "crack": 39
+  },
+  "val_images_for_manual_review": 268,
+  "test_images_for_manual_review": 267,
+  "spot_check_images": 124,
+  "cvat_packages": [
+    "E:\\DS\\5th Semester\\Projects\\ML\\Project\\data\\manual_review\\val_cvat_preannotations_yolo11.zip",
+    "E:\\DS\\5th Semester\\Projects\\ML\\Project\\data\\manual_review\\test_cvat_preannotations_yolo11.zip"
+  ],
+  "label_studio_packages": [
+    "E:\\DS\\5th Semester\\Projects\\ML\\Project\\data\\manual_review\\val_label_studio.json",
+    "E:\\DS\\5th Semester\\Projects\\ML\\Project\\data\\manual_review\\test_label_studio.json"
+  ],
+  "manual_review_status": "PENDING_HUMAN_VERIFICATION"
+}

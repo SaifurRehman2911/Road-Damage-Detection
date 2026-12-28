@@ -1,0 +1,167 @@
+# Central configuration for Pakistani Road Damage Detection (UET Lahore Research Project)
+project:
+  name: "pak-road-damage-detection"
+  institution: "BS Data Science, UET Lahore"
+  target_images: 1500
+  random_seed: 42
+  seeds: [42, 123, 2025]
+
+hardware:
+  device: "cpu"
+  cpu_workers: 4
+
+paths:
+  models_dir: "models"
+  pretrained_model: "models/yolo12s_RDD2022_best.pt"
+  raw_dir: "data/raw"
+  raw_videos_dir: "data/raw_videos"
+  sources_csv: "data/sources.csv"
+  cleaned_dir: "data/cleaned"
+  quarantine_dir: "data/quarantine"
+  dataset_dir: "data/dataset"
+  manual_review_dir: "data/manual_review"
+  spot_check_dir: "data/spot_check"
+  results_dir: "results"
+
+classes:
+  names:
+    0: "pothole"
+    1: "severe_pothole"
+    2: "crack"
+  rdd2022_map:
+    D00: "crack"
+    D10: "crack"
+    D20: "crack"
+    D40: "pothole"
+    # Repair (if present in model) is intentionally ignored/excluded from target classes
+
+severe_pothole_rule:
+  # Measurable promotion rule from pothole (D40) -> severe_pothole:
+  # Promoted if:
+  #   1) relative box area (w * h) >= min_rel_area (3.5% of image area), OR
+  #   2) relative box width w >= min_rel_width (25% of image width), OR
+  #   3) foreground hazard: y_center >= foreground_y_min AND (w * h) >= foreground_rel_area
+  min_rel_area: 0.035
+  min_rel_width: 0.25
+  foreground_y_min: 0.55
+  foreground_rel_area: 0.025
+
+scraping:
+  user_agent: "PakRoadDamageResearchBot/1.0 (BS Data Science, UET Lahore; non-commercial academic research)"
+  timeout_sec: 25
+  max_retries: 4
+  backoff_factor: 1.0
+  kartaview:
+    rate_limit_sec: 0.25
+    target_images: 1800
+    max_per_sequence: 20
+    min_frame_stride: 3
+    search_points:
+      # Major cities - urban streets, arterials, varied districts
+      - {city: "Lahore", area: "Mall_Canal_Ferozepur", lat: 31.5204, lng: 74.3587, radius: 12000, road_type: "urban_street"}
+      - {city: "Lahore", area: "WalledCity_Shahdara_GT", lat: 31.5820, lng: 74.3294, radius: 8000, road_type: "urban_street"}
+      - {city: "Lahore", area: "DHA_RingRoad_Raiwind", lat: 31.4697, lng: 74.4090, radius: 12000, road_type: "urban_arterial"}
+      - {city: "Karachi", area: "Shahrah_Saddar_Clifton", lat: 24.8607, lng: 67.0011, radius: 14000, road_type: "urban_street"}
+      - {city: "Karachi", area: "Gulshan_Malir_Korangi", lat: 24.9180, lng: 67.1200, radius: 14000, road_type: "urban_street"}
+      - {city: "Islamabad", area: "BlueArea_SrinagarHwy", lat: 33.7077, lng: 73.0498, radius: 12000, road_type: "urban_arterial"}
+      - {city: "Islamabad", area: "I10_Expressway_Sector", lat: 33.6500, lng: 73.0700, radius: 10000, road_type: "urban_street"}
+      - {city: "Rawalpindi", area: "MurreeRd_Saddar_GT", lat: 33.5973, lng: 73.0479, radius: 10000, road_type: "urban_street"}
+      - {city: "Peshawar", area: "UniversityRd_RingRd", lat: 34.0151, lng: 71.5249, radius: 12000, road_type: "urban_street"}
+      - {city: "Faisalabad", area: "Canal_SargodhaRd", lat: 31.4504, lng: 73.1350, radius: 12000, road_type: "urban_street"}
+      - {city: "Multan", area: "BosanRd_N5", lat: 30.1575, lng: 71.5249, radius: 12000, road_type: "urban_street"}
+      - {city: "Quetta", area: "JinnahRd_SariabRd", lat: 30.1798, lng: 66.9750, radius: 12000, road_type: "urban_street"}
+      - {city: "Gujranwala", area: "GTRoad_City", lat: 32.1877, lng: 74.1945, radius: 10000, road_type: "highway"}
+      - {city: "Sialkot", area: "City_WazirabadRd", lat: 32.4945, lng: 74.5229, radius: 10000, road_type: "urban_street"}
+      - {city: "Hyderabad", area: "AutoBhan_N5", lat: 25.3960, lng: 68.3578, radius: 12000, road_type: "urban_street"}
+      - {city: "Abbottabad", area: "KKH_N35", lat: 34.1688, lng: 73.2215, radius: 12000, road_type: "highway"}
+      - {city: "Gilgit", area: "KKH_MountainRoad", lat: 35.9208, lng: 74.3089, radius: 20000, road_type: "rural_mountain"}
+      - {city: "Murree", area: "HillRoad_N75", lat: 33.9070, lng: 73.3943, radius: 12000, road_type: "rural_mountain"}
+      - {city: "Bahawalpur", area: "N5_SouthernPunjab", lat: 29.3956, lng: 71.6836, radius: 12000, road_type: "highway"}
+      - {city: "Motorway_M2", area: "KallarKahar_SaltRange", lat: 32.7800, lng: 72.7000, radius: 25000, road_type: "highway"}
+      - {city: "Swat", area: "Mingora_RuralValley", lat: 34.7717, lng: 72.3602, radius: 15000, road_type: "rural_unpaved"}
+  wikimedia:
+    rate_limit_sec: 0.45
+    target_images: 450
+    max_width_px: 1280
+    categories:
+      - {category: "Category:Roads in Pakistan", city: "Pakistan_General", road_type: "highway"}
+      - {category: "Category:Streets in Lahore", city: "Lahore", road_type: "urban_street"}
+      - {category: "Category:Roads in Lahore", city: "Lahore", road_type: "urban_street"}
+      - {category: "Category:Streets in Karachi", city: "Karachi", road_type: "urban_street"}
+      - {category: "Category:Roads in Karachi", city: "Karachi", road_type: "urban_street"}
+      - {category: "Category:Roads in Islamabad", city: "Islamabad", road_type: "urban_arterial"}
+      - {category: "Category:Streets in Islamabad", city: "Islamabad", road_type: "urban_street"}
+      - {category: "Category:Streets in Rawalpindi", city: "Rawalpindi", road_type: "urban_street"}
+      - {category: "Category:Roads in Peshawar", city: "Peshawar", road_type: "urban_street"}
+      - {category: "Category:Highways in Pakistan", city: "Pakistan_Highway", road_type: "highway"}
+      - {category: "Category:Motorways of Pakistan", city: "Pakistan_Motorway", road_type: "highway"}
+      - {category: "Category:Karakoram Highway", city: "Gilgit_Baltistan", road_type: "rural_mountain"}
+      - {category: "Category:Grand Trunk Road in Pakistan", city: "Punjab_GT_Road", road_type: "highway"}
+      - {category: "Category:Unpaved roads in Pakistan", city: "Pakistan_Rural", road_type: "rural_unpaved"}
+      - {category: "Category:Roads in Gilgit-Baltistan", city: "Gilgit_Baltistan", road_type: "rural_mountain"}
+      - {category: "Category:Roads in Khyber Pakhtunkhwa", city: "KPK", road_type: "rural_mountain"}
+      - {category: "Category:Roads in Punjab, Pakistan", city: "Punjab", road_type: "highway"}
+      - {category: "Category:Roads in Sindh", city: "Sindh", road_type: "highway"}
+      - {category: "Category:Roads in Balochistan, Pakistan", city: "Balochistan", road_type: "rural_unpaved"}
+    search_queries:
+      - {query: "pothole Pakistan road", city: "Pakistan_General", road_type: "urban_street"}
+      - {query: "damaged road Lahore", city: "Lahore", road_type: "urban_street"}
+      - {query: "broken road Karachi", city: "Karachi", road_type: "urban_street"}
+      - {query: "flooded road Pakistan", city: "Pakistan_General", road_type: "urban_street"}
+      - {query: "traffic road Lahore", city: "Lahore", road_type: "urban_street"}
+      - {query: "traffic road Karachi", city: "Karachi", road_type: "urban_street"}
+      - {query: "street Islamabad road", city: "Islamabad", road_type: "urban_street"}
+      - {query: "unpaved road Pakistan", city: "Pakistan_Rural", road_type: "rural_unpaved"}
+      - {query: "dusty road Pakistan", city: "Pakistan_Rural", road_type: "rural_unpaved"}
+
+cleaning:
+  min_width: 320
+  min_height: 240
+  min_laplacian_var: 45.0
+  min_mean_brightness: 25.0
+  max_mean_brightness: 240.0
+  # pHash deduplication
+  phash_size: 8
+  phash_hamming_threshold: 8
+  # Non-road filtering heuristics
+  min_aspect_ratio: 0.45
+  max_aspect_ratio: 3.2
+  min_road_score: 0.30
+
+privacy:
+  blur_kernel_size: 51
+  box_pad_ratio: 0.15
+
+annotation:
+  split_ratios:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+  default_conf_threshold: 0.25
+  conf_sweep_candidates: [0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.50]
+  iou_nms: 0.50
+  spot_check_fraction: 0.10
+
+training:
+  imgsz: 416
+  batch: 8
+  epochs: 12
+  patience: 6
+  freeze: 10
+  bg_to_pos_ratio: 2.0
+  lr0: 0.002
+  lrf: 0.01
+  weight_decay: 0.0005
+  # Training-split-only augmentations (val and test are NEVER augmented)
+  augment:
+    fliplr: 0.5
+    flipud: 0.0
+    degrees: 7.0
+    hsv_h: 0.015
+    hsv_s: 0.45
+    hsv_v: 0.40
+    mosaic: 0.8
+    mixup: 0.0
+    scale: 0.35
+    translate: 0.10
+  lightweight_model: "yolo12n.pt"

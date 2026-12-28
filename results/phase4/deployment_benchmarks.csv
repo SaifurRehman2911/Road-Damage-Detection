@@ -1,0 +1,7 @@
+format,path,size_mb,params,gflops,latency_mean_ms,latency_p50_ms,fps_batch1,model,status
+PyTorch (.pt),E:\DS\5th Semester\Projects\ML\Project\results\runs\E2_yolo12s_seed2025\weights\best.pt,18.89,9254297.0,,262.65,265.46,3.81,E2_yolo12s_seed2025,
+PyTorch (.pt),E:\DS\5th Semester\Projects\ML\Project\results\runs\E4_yolo12n_seed42\weights\best.pt,5.51,2583577.0,,200.66,196.62,4.98,E4_yolo12n_seed42,
+ONNX (onnxruntime CPU),E:\DS\5th Semester\Projects\ML\Project\results\exports\E4_yolo12n_seed42_best.onnx,10.48,,,157.28,151.12,6.36,E4_yolo12n_seed42,ok
+TFLite (CPU),,,,,,,,E4_yolo12n_seed42,skipped: tensorflow + onnx2tf (~600 MB) not installed in .venv; install to enable TFLite export
+ONNX (onnxruntime CPU),E:\DS\5th Semester\Projects\ML\Project\results\exports\E2_yolo12s_seed2025_best.onnx,37.12,,,344.42,327.01,2.9,E2_yolo12s_seed2025,ok
+TFLite (CPU),,,,,,,,E2_yolo12s_seed2025,skipped: tensorflow + onnx2tf (~600 MB) not installed in .venv; install to enable TFLite export

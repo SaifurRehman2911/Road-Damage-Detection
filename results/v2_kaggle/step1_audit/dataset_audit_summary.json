@@ -1,0 +1,57 @@
+{
+  "source": "https://www.kaggle.com/datasets/mitangshu11/indian-roads-dataset",
+  "license": "Unknown (Kaggle \u2014 disclosed in Dataset Card)",
+  "raw_images_found": 4462,
+  "corrupt_skipped": 0,
+  "tiny_skipped": 0,
+  "exact_dups_removed": 527,
+  "clean_usable_images": 3935,
+  "total_boxes": 5012,
+  "unique_scene_clusters": 2017,
+  "multi_frame_clusters": 466,
+  "min_cross_split_hamming": {
+    "train_val": 10,
+    "train_test": 10,
+    "val_test": 10
+  },
+  "naive_random_split_leaked_test_images": 321,
+  "naive_random_split_leaked_test_pct": 54.31,
+  "splits": {
+    "train": {
+      "n_images": 2753,
+      "n_clusters": 1407,
+      "n_bg_images": 0,
+      "n_boxes": 3492,
+      "class_boxes": {
+        "pothole": 261,
+        "severe_pothole": 1075,
+        "speed_breaker": 732,
+        "unpaved_road": 1424
+      }
+    },
+    "val": {
+      "n_images": 591,
+      "n_clusters": 304,
+      "n_bg_images": 0,
+      "n_boxes": 754,
+      "class_boxes": {
+        "pothole": 57,
+        "severe_pothole": 263,
+        "speed_breaker": 198,
+        "unpaved_road": 236
+      }
+    },
+    "test": {
+      "n_images": 591,
+      "n_clusters": 306,
+      "n_bg_images": 0,
+      "n_boxes": 766,
+      "class_boxes": {
+        "pothole": 68,
+        "severe_pothole": 268,
+        "speed_breaker": 202,
+        "unpaved_road": 228
+      }
+    }
+  }
+}

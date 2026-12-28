@@ -1,0 +1,4889 @@
+{
+  "order": {
+    "val": [
+      "kartaview_6b5f3a124ae3",
+      "kartaview_128d6aaf5559",
+      "kartaview_cf3755cabcc2",
+      "kartaview_959737f16672",
+      "kartaview_d6930d878c8e",
+      "kartaview_5f9c0c30e875",
+      "kartaview_7e19b9328cb8",
+      "kartaview_31177354a1b2",
+      "kartaview_18dba14b8bd8",
+      "kartaview_ddb9447aaa7f",
+      "kartaview_10207aeed637",
+      "kartaview_1788cd76aab1",
+      "kartaview_bf562e709767",
+      "kartaview_979500678471",
+      "kartaview_1b7e22b3a189",
+      "kartaview_c086d1101595",
+      "kartaview_d9da4acdec33",
+      "kartaview_60c781cec8ff",
+      "kartaview_1e2525f265d6",
+      "kartaview_6959da8aba7e",
+      "kartaview_f83d3818323e",
+      "kartaview_1664294a162e",
+      "kartaview_4e28244d012a",
+      "kartaview_b9bc5b63f8cd",
+      "kartaview_0b2677491ca7",
+      "kartaview_205b5a799129",
+      "kartaview_25eefb38946f",
+      "kartaview_2ab23edd4457",
+      "kartaview_2f0d844f621e",
+      "kartaview_361e57152b60",
+      "kartaview_3a00bed298bf",
+      "kartaview_54d13b24aa12",
+      "kartaview_58104b647788",
+      "kartaview_6db40e775484",
+      "kartaview_7cd94954ec34",
+      "kartaview_839ff15110d1",
+      "kartaview_90edc8209e79",
+      "kartaview_b40462e62df3",
+      "kartaview_b9870204709f",
+      "kartaview_c14270d3062e",
+      "kartaview_cc3cf5dee434",
+      "kartaview_d9438d7ba4ce",
+      "kartaview_dc221147165e",
+      "kartaview_e446d5aa7648",
+      "kartaview_f60e9edf699d",
+      "kartaview_5e6602d63ee0",
+      "kartaview_948594d12a43",
+      "kartaview_6adb771493ee",
+      "kartaview_2cc147c0e09e",
+      "kartaview_415c23f891dc",
+      "kartaview_4307caba6113",
+      "kartaview_94b18ff3d1bd",
+      "kartaview_c324fe3ebe25",
+      "kartaview_965dfaca3249",
+      "kartaview_843bbe63bbe3",
+      "kartaview_993de622e30d",
+      "kartaview_bf9d2898cc7f",
+      "kartaview_541c47f96c54",
+      "kartaview_b2d1ca13c4dc",
+      "kartaview_e110aff38e5c",
+      "kartaview_394f3ab96542",
+      "kartaview_1001ad8f196d",
+      "kartaview_99867037c494",
+      "kartaview_c6d8a396ee3e",
+      "kartaview_d47129299782",
+      "kartaview_65dabc18fd11",
+      "kartaview_e4e31ca202ca",
+      "kartaview_83b176a7e451",
+      "kartaview_e686b82c69fc",
+      "kartaview_0eafc6508c57",
+      "kartaview_8c0dd2b2e956",
+      "kartaview_027288608187",
+      "kartaview_028e30d29dbe",
+      "kartaview_12f1da6a0e3e",
+      "kartaview_156541de6e8e",
+      "kartaview_25d71d7be40f",
+      "kartaview_2ba7f962c291",
+      "kartaview_33b3b3dfd893",
+      "kartaview_3568ce455596",
+      "kartaview_39c0a207befe",
+      "kartaview_4e68d0ecb57c",
+      "kartaview_519e2cd14e79",
+      "kartaview_5a0686ed2c15",
+      "kartaview_5eb84ac34ee8",
+      "kartaview_6297e376d6e3",
+      "kartaview_68ace0ddc882",
+      "kartaview_795415ac795e",
+      "kartaview_7b4fcf4ca876",
+      "kartaview_81ba0c6dc57f",
+      "kartaview_90feaf27f98f",
+      "kartaview_cf650070364f",
+      "kartaview_d14ad8ea5b4b",
+      "kartaview_dab1dfecc535",
+      "kartaview_e98d32488d25",
+      "kartaview_ec8f4c666d70",
+      "kartaview_dca1b1bdf7f7",
+      "kartaview_12c5203284bb",
+      "kartaview_a4af40a1cf41",
+      "kartaview_bf66433ec278",
+      "kartaview_56f1ca7a1cc5",
+      "kartaview_8afcf75f4f6b",
+      "kartaview_00d35827a3fc",
+      "kartaview_027e8d0bfc02",
+      "kartaview_02efc6eca53e",
+      "kartaview_031007c79e58",
+      "kartaview_03172100ed68",
+      "kartaview_056a598ee4fd",
+      "kartaview_06275f4461e0",
+      "kartaview_07ebde5b176d",
+      "kartaview_094253c9b46e",
+      "kartaview_0c0cc1839331",
+      "kartaview_0cb4cdf6e4b2",
+      "kartaview_0f8357f3831a",
+      "kartaview_0fbd30d25618",
+      "kartaview_12c2b1619a8e",
+      "kartaview_14e84765d793",
+      "kartaview_14e8f9785f4d",
+      "kartaview_1571a711d476",
+      "kartaview_178e3fe006bd",
+      "kartaview_1882738b2b07",
+      "kartaview_19091516ef5f",
+      "kartaview_1a05dd487c34",
+      "kartaview_1ae4bc93b1b4",
+      "kartaview_1bb6baf5b3ec",
+      "kartaview_20fc854974b1",
+      "kartaview_21f088db1adb",
+      "kartaview_2503f464dcd1",
+      "kartaview_25372d3f4c3c",
+      "kartaview_27c73e32dbb8",
+      "kartaview_2b79e78017e6",
+      "kartaview_2cfd558ee6b4",
+      "kartaview_2d78586f61a5",
+      "kartaview_2f1c1053a824",
+      "kartaview_2f6aa6c0ef4a",
+      "kartaview_2fa881a93a56",
+      "kartaview_32c1c5e658d6",
+      "kartaview_3a3fa5fd03b3",
+      "kartaview_3b990068d8f3",
+      "kartaview_3ce4792877da",
+      "kartaview_3d0c699b9929",
+      "kartaview_3d15827ca492",
+      "kartaview_3f099726f0a3",
+      "kartaview_3fcd3b379ecb",
+      "kartaview_401b0c288645",
+      "kartaview_413acd8c387d",
+      "kartaview_424d9a0ad780",
+      "kartaview_4294cad8cfdd",
+      "kartaview_43e525b967d9",
+      "kartaview_43fc6852875d",
+      "kartaview_4530d16c6547",
+      "kartaview_454099476f70",
+      "kartaview_478df1eacd48",
+      "kartaview_48a89c64eaf9",
+      "kartaview_4b7ef6aa6e65",
+      "kartaview_4c568c6a5bda",
+      "kartaview_4cb7476b47e6",
+      "kartaview_4df8d9f13549",
+      "kartaview_4e44055b5cd1",
+      "kartaview_4f0a30e52134",
+      "kartaview_500c650010c5",
+      "kartaview_50cac4484d5e",
+      "kartaview_52b07de1beed",
+      "kartaview_547e07695a28",
+      "kartaview_571553b45f66",
+      "kartaview_581f4430765a",
+      "kartaview_58cc36f68fa8",
+      "kartaview_5a602232d26e",
+      "kartaview_5b442da2da98",
+      "kartaview_5b96f6c4d09c",
+      "kartaview_5fe5246c8f12",
+      "kartaview_600ea11e76a1",
+      "kartaview_610a22cd5a25",
+      "kartaview_6262dd00ae7c",
+      "kartaview_6405afcf4354",
+      "kartaview_65ebe7868dbf",
+      "kartaview_675305f4c5db",
+      "kartaview_67a35675be79",
+      "kartaview_6c3918ec56e5",
+      "kartaview_6f66935e2b3b",
+      "kartaview_70804c81aad0",
+      "kartaview_70861f47fa24",
+      "kartaview_70d7d55e8f26",
+      "kartaview_70f6e035a23c",
+      "kartaview_723a10d0f839",
+      "kartaview_7270f8bef324",
+      "kartaview_7364c9fbc560",
+      "kartaview_76142096ca43",
+      "kartaview_778c93b8d5b4",
+      "kartaview_781bf2c97186",
+      "kartaview_7840f3cd8289",
+      "kartaview_79429d03fef5",
+      "kartaview_7a3f1c8fa194",
+      "kartaview_7b9e4a3b477f",
+      "kartaview_7e8c103f1c62",
+      "kartaview_7f91203188e4",
+      "kartaview_800afaa015d6",
+      "kartaview_80d106121db5",
+      "kartaview_864db5bdebd2",
+      "kartaview_8699ed278f95",
+      "kartaview_8848a9a7e3b4",
+      "kartaview_8a94de35a5d9",
+      "kartaview_916c3f5c3baf",
+      "kartaview_9257534c92d5",
+      "kartaview_a0219ac79476",
+      "kartaview_a3ed6c854f61",
+      "kartaview_a4565fabfaad",
+      "kartaview_a7d6a4c1eb8d",
+      "kartaview_ab39f448dcbe",
+      "kartaview_afcd18482a80",
+      "kartaview_afcf612942ea",
+      "kartaview_afd2bb4519b8",
+      "kartaview_b243dc845d5a",
+      "kartaview_b2deb4ae040f",
+      "kartaview_b3b8492b2c5f",
+      "kartaview_b69a0e017585",
+      "kartaview_baa020e60640",
+      "kartaview_bc7b8daee603",
+      "kartaview_bd364fef246c",
+      "kartaview_bdab6e8155bf",
+      "kartaview_bf3d000d6a08",
+      "kartaview_bfb9de9a4080",
+      "kartaview_bfda51092413",
+      "kartaview_c190b042354d",
+      "kartaview_c3ae890c2dc2",
+      "kartaview_c804154bbcbc",
+      "kartaview_ca8a87f1e5e3",
+      "kartaview_cc0d930bc3ab",
+      "kartaview_cd850c9d0338",
+      "kartaview_d00758ee0ac2",
+      "kartaview_d51ff4ec246f",
+      "kartaview_d522fbe997a9",
+      "kartaview_d674e30d75d3",
+      "kartaview_d81e54ac657c",
+      "kartaview_d96c5d47a846",
+      "kartaview_d9b8098493be",
+      "kartaview_db2e25c53c58",
+      "kartaview_dbe6dc647813",
+      "kartaview_de708ffd940f",
+      "kartaview_df604bd16d84",
+      "kartaview_e0180b189489",
+      "kartaview_e19c549048b1",
+      "kartaview_e3145a6d8dcb",
+      "kartaview_e3c432495a21",
+      "kartaview_e435ed6ee0f7",
+      "kartaview_e47651e0cd6c",
+      "kartaview_e4d44f867b71",
+      "kartaview_e59ca836d8c9",
+      "kartaview_e8ede0c222e8",
+      "kartaview_eb4bbc89d771",
+      "kartaview_f0f3897159ca",
+      "kartaview_f113ea9370ce",
+      "kartaview_f287aefa4157",
+      "kartaview_f2cb700643c0",
+      "kartaview_f489236f3baf",
+      "kartaview_f5527b9b339c",
+      "kartaview_f5b1c776d14f",
+      "kartaview_f5f0868042be",
+      "kartaview_f8303e352d5e",
+      "kartaview_f91da8c0bb5b",
+      "kartaview_fb7328c2ecc1",
+      "kartaview_fba46a9d5244",
+      "kartaview_fbd4c0c7678f",
+      "kartaview_fc1aed86058f",
+      "kartaview_fc37f07c6eba",
+      "kartaview_fd1b58ac3f13",
+      "kartaview_fdb29883fdb4",
+      "kartaview_fe0a885a4b8d",
+      "kartaview_fe8c27b71928"
+    ],
+    "test": [
+      "kartaview_2509b0611fb0",
+      "kartaview_4bd2c4d0b7ab",
+      "kartaview_c782cf167350",
+      "kartaview_cabc05ee05f3",
+      "kartaview_a99545ca2143",
+      "kartaview_a1e58348ad93",
+      "kartaview_9670aa8ffc34",
+      "kartaview_55c74eea43bf",
+      "kartaview_d206cd18a635",
+      "kartaview_a8626be7ccaf",
+      "kartaview_36618f2b0728",
+      "kartaview_affe7f11d829",
+      "kartaview_4a9e9d4f0fbf",
+      "kartaview_05b7ce9525ea",
+      "kartaview_16db749b5e6a",
+      "kartaview_b741a24ecb15",
+      "kartaview_7eb5f5421314",
+      "kartaview_343f10efeec5",
+      "kartaview_fd868a09dbf7",
+      "kartaview_04824f2d5968",
+      "kartaview_03c84f729692",
+      "kartaview_05ff470a2be5",
+      "kartaview_060bb1d62b2f",
+      "kartaview_08a08fc90bee",
+      "kartaview_3b1892f07156",
+      "kartaview_4a3521d7119e",
+      "kartaview_63fb32a1437c",
+      "kartaview_8db1c456471c",
+      "kartaview_94ae54cc7784",
+      "kartaview_c67d8846c10b",
+      "kartaview_ce6123912cfe",
+      "kartaview_eb0a112b0ac3",
+      "kartaview_925e1b70f5a7",
+      "kartaview_ff8a9fc022ea",
+      "kartaview_3bc592f6b156",
+      "kartaview_b5b27bc42d98",
+      "kartaview_f636f5717a20",
+      "kartaview_9a36e98b0314",
+      "kartaview_49a9d0f2b739",
+      "kartaview_8c825b3e1589",
+      "kartaview_a98d30d60052",
+      "kartaview_de1d434600c3",
+      "kartaview_7ef07522fecf",
+      "kartaview_066f76b9a5d4",
+      "kartaview_142e9f9d683f",
+      "kartaview_44c31679af06",
+      "kartaview_a3d59f6a1a85",
+      "kartaview_dfd263780141",
+      "kartaview_21e9f34a6cde",
+      "kartaview_629b68dc0a4a",
+      "kartaview_c28056e8ed67",
+      "kartaview_e792102029b2",
+      "kartaview_fdd4ce9f675f",
+      "kartaview_b79a1184f5a3",
+      "kartaview_0e726bf6d7ac",
+      "kartaview_8e3b1b8f2fb1",
+      "kartaview_01ab4ed34e54",
+      "kartaview_e9bade855577",
+      "kartaview_529146f1e407",
+      "kartaview_2bbec7eee1a8",
+      "kartaview_a67108bc11b5",
+      "kartaview_97b648cb20d1",
+      "kartaview_0e608ad96003",
+      "kartaview_7f05a0a626ea",
+      "kartaview_d2cad2203365",
+      "kartaview_74446d9d0001",
+      "kartaview_91246517f07b",
+      "kartaview_56d384ec71ae",
+      "kartaview_0ac6caaaae23",
+      "kartaview_599bba0678a0",
+      "kartaview_5b0f0c9fdcb6",
+      "kartaview_5eacadfd3cff",
+      "kartaview_8504c59a272f",
+      "kartaview_975dcec8a5c0",
+      "kartaview_c4fa62e05a9b",
+      "kartaview_c6af712f00f7",
+      "kartaview_dad3f839a5dc",
+      "kartaview_dbfcca51d83f",
+      "kartaview_f2e6d521cba1",
+      "kartaview_fa9441393a84",
+      "kartaview_fc763bc9c81d",
+      "kartaview_74e4495d449f",
+      "kartaview_d70d535f9e91",
+      "kartaview_88f147b8a88c",
+      "kartaview_940a816ba016",
+      "kartaview_eb2bd1837a73",
+      "kartaview_3f46506c0b07",
+      "kartaview_fd734fc66d80",
+      "kartaview_3a1cc469cb54",
+      "kartaview_b693ba1aeb1d",
+      "kartaview_2a5101e05260",
+      "kartaview_0459b8cae871",
+      "kartaview_04e038030adf",
+      "kartaview_0688adc23571",
+      "kartaview_0b4402ed8335",
+      "kartaview_0be8c7d8ffa7",
+      "kartaview_0c1f201bac0a",
+      "kartaview_0c3bb43e7560",
+      "kartaview_0c5472633dfe",
+      "kartaview_0dfc55968976",
+      "kartaview_0f2b6481d982",
+      "kartaview_10834198d8f1",
+      "kartaview_1084e7d95f6b",
+      "kartaview_11ce627b5a7f",
+      "kartaview_1497fa48e7d7",
+      "kartaview_15b7e4ceea36",
+      "kartaview_1921b10eb362",
+      "kartaview_19b59df48c3d",
+      "kartaview_1d8593ffc5ef",
+      "kartaview_1d91aaf4e9c2",
+      "kartaview_1db0dac21368",
+      "kartaview_1e32fab4c0e7",
+      "kartaview_1f5dca1186ca",
+      "kartaview_1f8309eb698b",
+      "kartaview_21cd983e64ae",
+      "kartaview_223a36fb1d31",
+      "kartaview_225c15a79421",
+      "kartaview_2671f8f152e2",
+      "kartaview_26d2df7c1295",
+      "kartaview_2bf12fffaa96",
+      "kartaview_2c12057ed32e",
+      "kartaview_2db1ebf27b5f",
+      "kartaview_2e169ddf5a95",
+      "kartaview_372b10ce5cdf",
+      "kartaview_3916e5d3e5bd",
+      "kartaview_39b6fb0ef17a",
+      "kartaview_3bb63ddd5ed0",
+      "kartaview_3c6406bd64ee",
+      "kartaview_3db150cee6dc",
+      "kartaview_3f11cfbffc05",
+      "kartaview_414da0957749",
+      "kartaview_42b21be1e186",
+      "kartaview_43092a18fe7b",
+      "kartaview_446f41ba43e5",
+      "kartaview_46f1adfeed3e",
+      "kartaview_4728900cb445",
+      "kartaview_4820bfa142c6",
+      "kartaview_4865e07782db",
+      "kartaview_4b27a8ab9a21",
+      "kartaview_4cf73cc2c4ce",
+      "kartaview_4fe403ffe6eb",
+      "kartaview_50d5520e35c3",
+      "kartaview_52dc43ea473d",
+      "kartaview_555e7863eecd",
+      "kartaview_557781ba9b28",
+      "kartaview_55d9de435a76",
+      "kartaview_55f7fa9458ec",
+      "kartaview_57dfcf358a43",
+      "kartaview_5b2ec4da9db5",
+      "kartaview_5b5cd2e13dd4",
+      "kartaview_5e4c2b25c2d9",
+      "kartaview_5f7ebf422eba",
+      "kartaview_63d33d6cb1ed",
+      "kartaview_655ec39b74eb",
+      "kartaview_675ff820d4a6",
+      "kartaview_6785601d1a59",
+      "kartaview_681dfed8c2f6",
+      "kartaview_68a7b4f987c3",
+      "kartaview_6a140a81b2c9",
+      "kartaview_6b88fd2c25db",
+      "kartaview_6bcdcb6415ab",
+      "kartaview_6c628540b0be",
+      "kartaview_6c6b7c526465",
+      "kartaview_6e6439ee0986",
+      "kartaview_6e94c246825d",
+      "kartaview_6f2f6f803d96",
+      "kartaview_6f629abaf4ab",
+      "kartaview_718984c848a2",
+      "kartaview_7364edb2738b",
+      "kartaview_747d47409e0b",
+      "kartaview_75657cc804c4",
+      "kartaview_76e88312e781",
+      "kartaview_7bed0ac3cb44",
+      "kartaview_7c2cc7ef3712",
+      "kartaview_7e9bf03a5235",
+      "kartaview_85d35ac649e5",
+      "kartaview_8607762f6ae8",
+      "kartaview_8762a1cf63eb",
+      "kartaview_8a0fc3a7afd3",
+      "kartaview_8a9d7d165ce6",
+      "kartaview_90117fe13c97",
+      "kartaview_9372ef237c3f",
+      "kartaview_93fe4c0b239a",
+      "kartaview_948f871fa43e",
+      "kartaview_9532262b2c0a",
+      "kartaview_96842a84cba9",
+      "kartaview_97c9da14857b",
+      "kartaview_9cae420c8fcb",
+      "kartaview_9d2f97f48b19",
+      "kartaview_9fa8cc3c49f0",
+      "kartaview_a05c6469bfdf",
+      "kartaview_a2696e31904a",
+      "kartaview_a2cf74e24ed3",
+      "kartaview_a49edd86a6cd",
+      "kartaview_a5e8a8ec5f25",
+      "kartaview_a91b1df2065e",
+      "kartaview_a9c4b951d1b2",
+      "kartaview_a9d2222dae0d",
+      "kartaview_aa8aded96765",
+      "kartaview_aadb33a8638d",
+      "kartaview_ac669fd8e28e",
+      "kartaview_acf5b016d985",
+      "kartaview_ad141c8aa049",
+      "kartaview_afc5ad1edb1d",
+      "kartaview_b00d780ff202",
+      "kartaview_b159673aebce",
+      "kartaview_b1a62a66512e",
+      "kartaview_b214955e2fed",
+      "kartaview_b27336bd96e5",
+      "kartaview_b48a98966d0d",
+      "kartaview_b5399df45cb9",
+      "kartaview_b5654b4dd49b",
+      "kartaview_b606894082bf",
+      "kartaview_b66eb6c7461e",
+      "kartaview_b7b0bb4cf759",
+      "kartaview_b8e2c75439fa",
+      "kartaview_b8ea30eb8a35",
+      "kartaview_b9ae45f07cf8",
+      "kartaview_b9b0cd9d3494",
+      "kartaview_b9d03b00b26c",
+      "kartaview_ba3551e96497",
+      "kartaview_bbd75b35fba4",
+      "kartaview_bf1e1a04e3e3",
+      "kartaview_bfe17e214a3b",
+      "kartaview_c1e9385c4fae",
+      "kartaview_c49038ecba13",
+      "kartaview_c4965892970b",
+      "kartaview_c4bbf6a81702",
+      "kartaview_c787b5e09c78",
+      "kartaview_cbd476b38593",
+      "kartaview_cd46a804f952",
+      "kartaview_d154e748c4f3",
+      "kartaview_d1e243f74653",
+      "kartaview_d28930e65c5d",
+      "kartaview_d2cf90625f38",
+      "kartaview_d31910e67a28",
+      "kartaview_d380b453b7bd",
+      "kartaview_d525d863cba1",
+      "kartaview_d59db7fcb516",
+      "kartaview_d5f437d29af1",
+      "kartaview_d63ab59216a2",
+      "kartaview_dae209277cd0",
+      "kartaview_dbd55660f778",
+      "kartaview_dde3c005d80e",
+      "kartaview_e50798fc81e8",
+      "kartaview_e62b502a654e",
+      "kartaview_e84f216cf81f",
+      "kartaview_e8bcb5fb7cdc",
+      "kartaview_e8f2ac379c7c",
+      "kartaview_ec1ec6b93b1c",
+      "kartaview_ed6fcb1ddb4e",
+      "kartaview_ed93dad367ac",
+      "kartaview_edd4c02e2ecb",
+      "kartaview_ee0a4900019c",
+      "kartaview_ef7c520b8a53",
+      "kartaview_efe6b96be702",
+      "kartaview_efed6b2f1987",
+      "kartaview_f176b69235a8",
+      "kartaview_f3014a496df2",
+      "kartaview_f4b1ef00497f",
+      "kartaview_f5b731a28823",
+      "kartaview_f66663a3236d",
+      "kartaview_f843c92f3e99",
+      "kartaview_f8ece0640bc6",
+      "kartaview_fda22be8f4bd",
+      "kartaview_fe4f3c0b1303",
+      "kartaview_fe57015b244f"
+    ]
+  },
+  "tiers": {
+    "val": {
+      "kartaview_6b5f3a124ae3": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.2146
+      },
+      "kartaview_128d6aaf5559": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.1997
+      },
+      "kartaview_cf3755cabcc2": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.1918,
+        "e2_conf": 0.0
+      },
+      "kartaview_959737f16672": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.1802
+      },
+      "kartaview_d6930d878c8e": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.1506
+      },
+      "kartaview_5f9c0c30e875": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.1335,
+        "e2_conf": 0.0802
+      },
+      "kartaview_7e19b9328cb8": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.2337,
+        "e2_conf": 0.3262
+      },
+      "kartaview_31177354a1b2": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.1053,
+        "e2_conf": 0.1216
+      },
+      "kartaview_18dba14b8bd8": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0812
+      },
+      "kartaview_ddb9447aaa7f": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0812
+      },
+      "kartaview_10207aeed637": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0789
+      },
+      "kartaview_1788cd76aab1": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0785
+      },
+      "kartaview_bf562e709767": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0537,
+        "e2_conf": 0.2566
+      },
+      "kartaview_979500678471": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.4335,
+        "e2_conf": 0.2386
+      },
+      "kartaview_1b7e22b3a189": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.7863,
+        "e2_conf": 0.5712
+      },
+      "kartaview_c086d1101595": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.2769,
+        "e2_conf": 0.4734
+      },
+      "kartaview_d9da4acdec33": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.8462,
+        "e2_conf": 0.6845
+      },
+      "kartaview_60c781cec8ff": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.3089
+      },
+      "kartaview_1e2525f265d6": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.7576,
+        "e2_conf": 0.8494
+      },
+      "kartaview_6959da8aba7e": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.279,
+        "e2_conf": 0.1302
+      },
+      "kartaview_f83d3818323e": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.2924,
+        "e2_conf": 0.0827
+      },
+      "kartaview_1664294a162e": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.8222,
+        "e2_conf": 0.746
+      },
+      "kartaview_4e28244d012a": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.6181,
+        "e2_conf": 0.6667
+      },
+      "kartaview_b9bc5b63f8cd": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.7345,
+        "e2_conf": 0.7631
+      },
+      "kartaview_0b2677491ca7": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_205b5a799129": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_25eefb38946f": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_2ab23edd4457": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_2f0d844f621e": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_361e57152b60": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_3a00bed298bf": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_54d13b24aa12": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_58104b647788": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6db40e775484": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_7cd94954ec34": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_839ff15110d1": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_90edc8209e79": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b40462e62df3": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b9870204709f": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_c14270d3062e": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_cc3cf5dee434": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d9438d7ba4ce": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_dc221147165e": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e446d5aa7648": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f60e9edf699d": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_5e6602d63ee0": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0907,
+        "e2_conf": 0.3266
+      },
+      "kartaview_948594d12a43": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.7061,
+        "e2_conf": 0.0
+      },
+      "kartaview_6adb771493ee": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.4067,
+        "e2_conf": 0.0
+      },
+      "kartaview_2cc147c0e09e": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.2731,
+        "e2_conf": 0.3575
+      },
+      "kartaview_415c23f891dc": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.438
+      },
+      "kartaview_4307caba6113": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.339,
+        "e2_conf": 0.6744
+      },
+      "kartaview_94b18ff3d1bd": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.2923,
+        "e2_conf": 0.5942
+      },
+      "kartaview_c324fe3ebe25": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.5159,
+        "e2_conf": 0.8104
+      },
+      "kartaview_965dfaca3249": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.2861,
+        "e2_conf": 0.4141
+      },
+      "kartaview_843bbe63bbe3": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sialkot",
+        "cabin_warning": true,
+        "e1_conf": 0.5661,
+        "e2_conf": 0.8057
+      },
+      "kartaview_993de622e30d": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.3162,
+        "e2_conf": 0.4848
+      },
+      "kartaview_bf9d2898cc7f": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.233
+      },
+      "kartaview_541c47f96c54": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.2059,
+        "e2_conf": 0.0
+      },
+      "kartaview_b2d1ca13c4dc": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.1995
+      },
+      "kartaview_e110aff38e5c": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.244,
+        "e2_conf": 0.0718
+      },
+      "kartaview_394f3ab96542": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Murree",
+        "cabin_warning": false,
+        "e1_conf": 0.1834,
+        "e2_conf": 0.0
+      },
+      "kartaview_1001ad8f196d": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.1802,
+        "e2_conf": 0.0
+      },
+      "kartaview_99867037c494": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.1754,
+        "e2_conf": 0.096
+      },
+      "kartaview_c6d8a396ee3e": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Murree",
+        "cabin_warning": false,
+        "e1_conf": 0.1346,
+        "e2_conf": 0.0
+      },
+      "kartaview_d47129299782": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.1309,
+        "e2_conf": 0.0
+      },
+      "kartaview_65dabc18fd11": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.1202
+      },
+      "kartaview_e4e31ca202ca": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.134,
+        "e2_conf": 0.0862
+      },
+      "kartaview_83b176a7e451": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0968,
+        "e2_conf": 0.0
+      },
+      "kartaview_e686b82c69fc": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0731,
+        "e2_conf": 0.1062
+      },
+      "kartaview_0eafc6508c57": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0927,
+        "e2_conf": 0.0
+      },
+      "kartaview_8c0dd2b2e956": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0881
+      },
+      "kartaview_027288608187": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Mardan",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_028e30d29dbe": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Mardan",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_12f1da6a0e3e": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_156541de6e8e": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_25d71d7be40f": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_2ba7f962c291": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Murree",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_33b3b3dfd893": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_3568ce455596": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_39c0a207befe": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4e68d0ecb57c": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_519e2cd14e79": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_5a0686ed2c15": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_5eb84ac34ee8": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6297e376d6e3": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_68ace0ddc882": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_795415ac795e": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_7b4fcf4ca876": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Murree",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_81ba0c6dc57f": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Mardan",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_90feaf27f98f": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_cf650070364f": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Murree",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d14ad8ea5b4b": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_dab1dfecc535": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e98d32488d25": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_ec8f4c666d70": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_dca1b1bdf7f7": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0725
+      },
+      "kartaview_12c5203284bb": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Mardan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.07
+      },
+      "kartaview_a4af40a1cf41": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0635,
+        "e2_conf": 0.0
+      },
+      "kartaview_bf66433ec278": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0592
+      },
+      "kartaview_56f1ca7a1cc5": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0522
+      },
+      "kartaview_8afcf75f4f6b": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0503
+      },
+      "kartaview_00d35827a3fc": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_027e8d0bfc02": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_02efc6eca53e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_031007c79e58": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_03172100ed68": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Mardan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_056a598ee4fd": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_06275f4461e0": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Mardan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_07ebde5b176d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_094253c9b46e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Murree",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_0c0cc1839331": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_0cb4cdf6e4b2": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Murree",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_0f8357f3831a": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_0fbd30d25618": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_12c2b1619a8e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_14e84765d793": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_14e8f9785f4d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_1571a711d476": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_178e3fe006bd": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_1882738b2b07": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_19091516ef5f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_1a05dd487c34": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_1ae4bc93b1b4": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_1bb6baf5b3ec": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_20fc854974b1": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_21f088db1adb": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_2503f464dcd1": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Murree",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_25372d3f4c3c": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_27c73e32dbb8": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_2b79e78017e6": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_2cfd558ee6b4": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Mardan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_2d78586f61a5": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Multan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_2f1c1053a824": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_2f6aa6c0ef4a": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Mardan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_2fa881a93a56": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_32c1c5e658d6": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_3a3fa5fd03b3": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_3b990068d8f3": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_3ce4792877da": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_3d0c699b9929": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_3d15827ca492": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_3f099726f0a3": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_3fcd3b379ecb": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_401b0c288645": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_413acd8c387d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_424d9a0ad780": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4294cad8cfdd": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_43e525b967d9": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_43fc6852875d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4530d16c6547": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_454099476f70": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_478df1eacd48": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_48a89c64eaf9": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4b7ef6aa6e65": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Murree",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4c568c6a5bda": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4cb7476b47e6": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4df8d9f13549": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4e44055b5cd1": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4f0a30e52134": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_500c650010c5": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_50cac4484d5e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_52b07de1beed": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_547e07695a28": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_571553b45f66": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_581f4430765a": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_58cc36f68fa8": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_5a602232d26e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_5b442da2da98": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_5b96f6c4d09c": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_5fe5246c8f12": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_600ea11e76a1": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_610a22cd5a25": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Multan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6262dd00ae7c": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6405afcf4354": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_65ebe7868dbf": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_675305f4c5db": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_67a35675be79": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6c3918ec56e5": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6f66935e2b3b": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_70804c81aad0": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_70861f47fa24": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Multan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_70d7d55e8f26": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Mardan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_70f6e035a23c": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_723a10d0f839": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_7270f8bef324": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_7364c9fbc560": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_76142096ca43": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_778c93b8d5b4": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_781bf2c97186": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_7840f3cd8289": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_79429d03fef5": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_7a3f1c8fa194": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_7b9e4a3b477f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_7e8c103f1c62": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Multan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_7f91203188e4": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_800afaa015d6": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Multan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_80d106121db5": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_864db5bdebd2": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_8699ed278f95": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_8848a9a7e3b4": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_8a94de35a5d9": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_916c3f5c3baf": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_9257534c92d5": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Multan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_a0219ac79476": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Multan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_a3ed6c854f61": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_a4565fabfaad": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Multan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_a7d6a4c1eb8d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_ab39f448dcbe": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Multan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_afcd18482a80": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_afcf612942ea": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Murree",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_afd2bb4519b8": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b243dc845d5a": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b2deb4ae040f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b3b8492b2c5f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b69a0e017585": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_baa020e60640": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_bc7b8daee603": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_bd364fef246c": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_bdab6e8155bf": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_bf3d000d6a08": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_bfb9de9a4080": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_bfda51092413": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_c190b042354d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_c3ae890c2dc2": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_c804154bbcbc": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_ca8a87f1e5e3": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_cc0d930bc3ab": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_cd850c9d0338": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d00758ee0ac2": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Multan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d51ff4ec246f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d522fbe997a9": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d674e30d75d3": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d81e54ac657c": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d96c5d47a846": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d9b8098493be": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_db2e25c53c58": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Multan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_dbe6dc647813": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_de708ffd940f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_df604bd16d84": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gilgit",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e0180b189489": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Mardan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e19c549048b1": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e3145a6d8dcb": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e3c432495a21": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Murree",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e435ed6ee0f7": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e47651e0cd6c": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e4d44f867b71": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e59ca836d8c9": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e8ede0c222e8": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_eb4bbc89d771": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f0f3897159ca": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f113ea9370ce": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f287aefa4157": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f2cb700643c0": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f489236f3baf": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Multan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f5527b9b339c": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Mardan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f5b1c776d14f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f5f0868042be": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f8303e352d5e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f91da8c0bb5b": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_fb7328c2ecc1": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_fba46a9d5244": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_fbd4c0c7678f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_fc1aed86058f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_fc37f07c6eba": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_fd1b58ac3f13": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_fdb29883fdb4": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_fe0a885a4b8d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_fe8c27b71928": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      }
+    },
+    "test": {
+      "kartaview_2509b0611fb0": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.2181
+      },
+      "kartaview_4bd2c4d0b7ab": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.2055
+      },
+      "kartaview_c782cf167350": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.1823,
+        "e2_conf": 0.1327
+      },
+      "kartaview_cabc05ee05f3": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.1281
+      },
+      "kartaview_a99545ca2143": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0955,
+        "e2_conf": 0.1263
+      },
+      "kartaview_a1e58348ad93": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.1065
+      },
+      "kartaview_9670aa8ffc34": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.1051,
+        "e2_conf": 0.0
+      },
+      "kartaview_55c74eea43bf": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.1002,
+        "e2_conf": 0.0
+      },
+      "kartaview_d206cd18a635": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0973
+      },
+      "kartaview_a8626be7ccaf": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0966
+      },
+      "kartaview_36618f2b0728": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0918,
+        "e2_conf": 0.0
+      },
+      "kartaview_affe7f11d829": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0902
+      },
+      "kartaview_4a9e9d4f0fbf": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0821
+      },
+      "kartaview_05b7ce9525ea": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0815
+      },
+      "kartaview_16db749b5e6a": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0736
+      },
+      "kartaview_b741a24ecb15": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0597
+      },
+      "kartaview_7eb5f5421314": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0588
+      },
+      "kartaview_343f10efeec5": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0574
+      },
+      "kartaview_fd868a09dbf7": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.247,
+        "e2_conf": 0.4654
+      },
+      "kartaview_04824f2d5968": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.3006
+      },
+      "kartaview_03c84f729692": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_05ff470a2be5": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_060bb1d62b2f": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_08a08fc90bee": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_3b1892f07156": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4a3521d7119e": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_63fb32a1437c": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_8db1c456471c": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_94ae54cc7784": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_c67d8846c10b": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_ce6123912cfe": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_eb0a112b0ac3": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Mardan",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_925e1b70f5a7": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.6878
+      },
+      "kartaview_ff8a9fc022ea": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0843,
+        "e2_conf": 0.3786
+      },
+      "kartaview_3bc592f6b156": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.4727
+      },
+      "kartaview_b5b27bc42d98": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0912,
+        "e2_conf": 0.5629
+      },
+      "kartaview_f636f5717a20": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sialkot",
+        "cabin_warning": true,
+        "e1_conf": 0.3711,
+        "e2_conf": 0.2203
+      },
+      "kartaview_9a36e98b0314": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.4558
+      },
+      "kartaview_49a9d0f2b739": {
+        "tier": 1,
+        "tier_label": "T1_DETECTED_OR_SILVER",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.2843,
+        "e2_conf": 0.5205
+      },
+      "kartaview_8c825b3e1589": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.2244
+      },
+      "kartaview_a98d30d60052": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.2484
+      },
+      "kartaview_de1d434600c3": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.1849,
+        "e2_conf": 0.0
+      },
+      "kartaview_7ef07522fecf": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.1759
+      },
+      "kartaview_066f76b9a5d4": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.1475,
+        "e2_conf": 0.0
+      },
+      "kartaview_142e9f9d683f": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.1417
+      },
+      "kartaview_44c31679af06": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.1412
+      },
+      "kartaview_a3d59f6a1a85": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0599,
+        "e2_conf": 0.1449
+      },
+      "kartaview_dfd263780141": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.134
+      },
+      "kartaview_21e9f34a6cde": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.1257
+      },
+      "kartaview_629b68dc0a4a": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.1169
+      },
+      "kartaview_c28056e8ed67": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.1166
+      },
+      "kartaview_e792102029b2": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.1158
+      },
+      "kartaview_fdd4ce9f675f": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.1013,
+        "e2_conf": 0.1316
+      },
+      "kartaview_b79a1184f5a3": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.112
+      },
+      "kartaview_0e726bf6d7ac": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.1004
+      },
+      "kartaview_8e3b1b8f2fb1": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0997
+      },
+      "kartaview_01ab4ed34e54": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Mardan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0992
+      },
+      "kartaview_e9bade855577": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0957
+      },
+      "kartaview_529146f1e407": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0912
+      },
+      "kartaview_2bbec7eee1a8": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0895
+      },
+      "kartaview_a67108bc11b5": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0877
+      },
+      "kartaview_97b648cb20d1": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.086
+      },
+      "kartaview_0e608ad96003": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0844
+      },
+      "kartaview_7f05a0a626ea": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0816
+      },
+      "kartaview_d2cad2203365": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0805,
+        "e2_conf": 0.0
+      },
+      "kartaview_74446d9d0001": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0803,
+        "e2_conf": 0.0
+      },
+      "kartaview_91246517f07b": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0871,
+        "e2_conf": 0.0956
+      },
+      "kartaview_56d384ec71ae": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Sahiwal",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0671
+      },
+      "kartaview_0ac6caaaae23": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_599bba0678a0": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Mardan",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_5b0f0c9fdcb6": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_5eacadfd3cff": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_8504c59a272f": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Bahawalpur",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_975dcec8a5c0": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Peshawar",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_c4fa62e05a9b": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Mardan",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_c6af712f00f7": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Mardan",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_dad3f839a5dc": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_dbfcca51d83f": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f2e6d521cba1": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Mardan",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_fa9441393a84": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "Gilgit",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_fc763bc9c81d": {
+        "tier": 2,
+        "tier_label": "T2_ACTIVE_UNCERTAIN",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": true,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_74e4495d449f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gilgit",
+        "cabin_warning": false,
+        "e1_conf": 0.073,
+        "e2_conf": 0.0
+      },
+      "kartaview_d70d535f9e91": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0645
+      },
+      "kartaview_88f147b8a88c": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0627
+      },
+      "kartaview_940a816ba016": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.061
+      },
+      "kartaview_eb2bd1837a73": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0593,
+        "e2_conf": 0.0
+      },
+      "kartaview_3f46506c0b07": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0578
+      },
+      "kartaview_fd734fc66d80": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0558
+      },
+      "kartaview_3a1cc469cb54": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0535
+      },
+      "kartaview_b693ba1aeb1d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0511,
+        "e2_conf": 0.0
+      },
+      "kartaview_2a5101e05260": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0505
+      },
+      "kartaview_0459b8cae871": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_04e038030adf": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_0688adc23571": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_0b4402ed8335": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_0be8c7d8ffa7": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_0c1f201bac0a": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_0c3bb43e7560": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_0c5472633dfe": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_0dfc55968976": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_0f2b6481d982": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_10834198d8f1": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_1084e7d95f6b": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_11ce627b5a7f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_1497fa48e7d7": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_15b7e4ceea36": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_1921b10eb362": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_19b59df48c3d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_1d8593ffc5ef": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_1d91aaf4e9c2": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_1db0dac21368": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_1e32fab4c0e7": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_1f5dca1186ca": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_1f8309eb698b": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_21cd983e64ae": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_223a36fb1d31": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_225c15a79421": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_2671f8f152e2": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_26d2df7c1295": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_2bf12fffaa96": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_2c12057ed32e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_2db1ebf27b5f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_2e169ddf5a95": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_372b10ce5cdf": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gilgit",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_3916e5d3e5bd": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_39b6fb0ef17a": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_3bb63ddd5ed0": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_3c6406bd64ee": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_3db150cee6dc": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_3f11cfbffc05": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_414da0957749": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_42b21be1e186": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_43092a18fe7b": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_446f41ba43e5": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_46f1adfeed3e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Mardan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4728900cb445": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4820bfa142c6": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4865e07782db": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4b27a8ab9a21": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4cf73cc2c4ce": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_4fe403ffe6eb": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Mardan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_50d5520e35c3": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_52dc43ea473d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_555e7863eecd": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_557781ba9b28": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_55d9de435a76": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_55f7fa9458ec": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_57dfcf358a43": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_5b2ec4da9db5": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gilgit",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_5b5cd2e13dd4": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_5e4c2b25c2d9": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_5f7ebf422eba": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_63d33d6cb1ed": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Mardan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_655ec39b74eb": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_675ff820d4a6": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6785601d1a59": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_681dfed8c2f6": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_68a7b4f987c3": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6a140a81b2c9": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6b88fd2c25db": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6bcdcb6415ab": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Mardan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6c628540b0be": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6c6b7c526465": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6e6439ee0986": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Mardan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6e94c246825d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6f2f6f803d96": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_6f629abaf4ab": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_718984c848a2": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_7364edb2738b": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_747d47409e0b": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_75657cc804c4": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_76e88312e781": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_7bed0ac3cb44": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_7c2cc7ef3712": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gilgit",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_7e9bf03a5235": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_85d35ac649e5": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_8607762f6ae8": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_8762a1cf63eb": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_8a0fc3a7afd3": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_8a9d7d165ce6": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_90117fe13c97": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_9372ef237c3f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_93fe4c0b239a": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_948f871fa43e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_9532262b2c0a": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_96842a84cba9": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_97c9da14857b": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sahiwal",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_9cae420c8fcb": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_9d2f97f48b19": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_9fa8cc3c49f0": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_a05c6469bfdf": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_a2696e31904a": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_a2cf74e24ed3": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_a49edd86a6cd": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_a5e8a8ec5f25": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_a91b1df2065e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_a9c4b951d1b2": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_a9d2222dae0d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_aa8aded96765": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_aadb33a8638d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_ac669fd8e28e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_acf5b016d985": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_ad141c8aa049": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gilgit",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_afc5ad1edb1d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b00d780ff202": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b159673aebce": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b1a62a66512e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b214955e2fed": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b27336bd96e5": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b48a98966d0d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b5399df45cb9": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b5654b4dd49b": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b606894082bf": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b66eb6c7461e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b7b0bb4cf759": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b8e2c75439fa": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujranwala",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b8ea30eb8a35": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sheikhupura",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b9ae45f07cf8": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b9b0cd9d3494": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_b9d03b00b26c": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_ba3551e96497": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_bbd75b35fba4": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_bf1e1a04e3e3": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_bfe17e214a3b": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_c1e9385c4fae": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_c49038ecba13": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_c4965892970b": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_c4bbf6a81702": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_c787b5e09c78": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Rawalpindi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_cbd476b38593": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_cd46a804f952": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d154e748c4f3": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d1e243f74653": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d28930e65c5d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d2cf90625f38": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d31910e67a28": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d380b453b7bd": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d525d863cba1": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d59db7fcb516": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d5f437d29af1": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_d63ab59216a2": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Peshawar",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_dae209277cd0": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_dbd55660f778": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_dde3c005d80e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Hyderabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e50798fc81e8": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Mardan",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e62b502a654e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e84f216cf81f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e8bcb5fb7cdc": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_e8f2ac379c7c": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_ec1ec6b93b1c": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Islamabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_ed6fcb1ddb4e": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_ed93dad367ac": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_edd4c02e2ecb": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Swat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_ee0a4900019c": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sargodha",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_ef7c520b8a53": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Faisalabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_efe6b96be702": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Bahawalpur",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_efed6b2f1987": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Gujrat",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f176b69235a8": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Abbottabad",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f3014a496df2": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f4b1ef00497f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Lahore",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f5b731a28823": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f66663a3236d": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sialkot",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f843c92f3e99": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_f8ece0640bc6": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Sindh_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_fda22be8f4bd": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Karachi",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_fe4f3c0b1303": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "Punjab_Rural_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      },
+      "kartaview_fe57015b244f": {
+        "tier": 3,
+        "tier_label": "T3_FAST_BG_CHECK",
+        "city": "KPK_Mountain_Highway",
+        "cabin_warning": false,
+        "e1_conf": 0.0,
+        "e2_conf": 0.0
+      }
+    }
+  },
+  "iaa_subset": {
+    "val": [
+      "kartaview_519e2cd14e79",
+      "kartaview_1b7e22b3a189",
+      "kartaview_959737f16672",
+      "kartaview_ec8f4c666d70",
+      "kartaview_839ff15110d1",
+      "kartaview_54d13b24aa12",
+      "kartaview_2f0d844f621e",
+      "kartaview_60c781cec8ff",
+      "kartaview_979500678471",
+      "kartaview_795415ac795e",
+      "kartaview_0eafc6508c57",
+      "kartaview_1788cd76aab1",
+      "kartaview_25d71d7be40f",
+      "kartaview_843bbe63bbe3",
+      "kartaview_d6930d878c8e",
+      "kartaview_027e8d0bfc02",
+      "kartaview_178e3fe006bd",
+      "kartaview_454099476f70",
+      "kartaview_4c568c6a5bda",
+      "kartaview_c804154bbcbc",
+      "kartaview_f0f3897159ca",
+      "kartaview_00d35827a3fc",
+      "kartaview_df604bd16d84",
+      "kartaview_424d9a0ad780",
+      "kartaview_fbd4c0c7678f",
+      "kartaview_d9b8098493be",
+      "kartaview_9257534c92d5"
+    ],
+    "test": [
+      "kartaview_94ae54cc7784",
+      "kartaview_e9bade855577",
+      "kartaview_c6af712f00f7",
+      "kartaview_b5b27bc42d98",
+      "kartaview_2509b0611fb0",
+      "kartaview_03c84f729692",
+      "kartaview_0e726bf6d7ac",
+      "kartaview_066f76b9a5d4",
+      "kartaview_dbfcca51d83f",
+      "kartaview_04824f2d5968",
+      "kartaview_8db1c456471c",
+      "kartaview_975dcec8a5c0",
+      "kartaview_05b7ce9525ea",
+      "kartaview_affe7f11d829",
+      "kartaview_21e9f34a6cde",
+      "kartaview_15b7e4ceea36",
+      "kartaview_7bed0ac3cb44",
+      "kartaview_747d47409e0b",
+      "kartaview_d31910e67a28",
+      "kartaview_5b2ec4da9db5",
+      "kartaview_04e038030adf",
+      "kartaview_aa8aded96765",
+      "kartaview_b9b0cd9d3494",
+      "kartaview_1f5dca1186ca",
+      "kartaview_8762a1cf63eb",
+      "kartaview_10834198d8f1",
+      "kartaview_bf1e1a04e3e3"
+    ]
+  }
+}

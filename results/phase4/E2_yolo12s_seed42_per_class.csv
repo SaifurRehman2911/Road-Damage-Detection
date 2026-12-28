@@ -1,0 +1,4 @@
+class_id,class_name,gt_count,tp,fp,fn,precision,recall,f1,mAP50,mAP50_95
+0,pothole,20,0,2,20,0.0,0.0,0.0,0.0001,0.0
+1,severe_pothole,6,0,0,6,0.0,0.0,0.0,0.0,0.0
+2,crack,8,1,4,7,0.2,0.125,0.1538,0.0949,0.0442

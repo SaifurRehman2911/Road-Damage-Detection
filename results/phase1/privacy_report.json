@@ -1,0 +1,8 @@
+{
+  "usable_images_anonymized": 1780,
+  "images_with_regions_blurred": 563,
+  "total_face_regions_blurred": 204,
+  "total_plate_regions_blurred": 620,
+  "face_detector": "OpenCV Zoo YuNet (face_detection_yunet_2023mar.onnx, score>=0.55)",
+  "plate_detector": "Contour + Sobel-X stroke density Pakistani plate detector"
+}

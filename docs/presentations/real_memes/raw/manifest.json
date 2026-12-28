@@ -1,0 +1,82 @@
+{
+  "01_disaster_girl": {
+    "file": "01_disaster_girl.jpg",
+    "source": "imgflip:Disaster Girl",
+    "url": "https://i.imgflip.com/23ls.jpg"
+  },
+  "02_this_is_fine": {
+    "file": "02_this_is_fine.jpg",
+    "source": "imgflip:This Is Fine",
+    "url": "https://i.imgflip.com/wxica.jpg"
+  },
+  "03_is_this_a_pigeon": {
+    "file": "03_is_this_a_pigeon.jpg",
+    "source": "imgflip:Is This A Pigeon",
+    "url": "https://i.imgflip.com/1o00in.jpg"
+  },
+  "04_drake": {
+    "file": "04_drake.jpg",
+    "source": "imgflip:Drake Hotline Bling",
+    "url": "https://i.imgflip.com/30b1gx.jpg"
+  },
+  "05_spiderman_pointing": {
+    "file": "05_spiderman_pointing.jpg",
+    "source": "imgflip:spiderman pointing at spiderman",
+    "url": "https://i.imgflip.com/1tkjq9.jpg"
+  },
+  "06_hide_the_pain_harold": {
+    "file": "06_hide_the_pain_harold.jpg",
+    "source": "imgflip:Hide the Pain Harold",
+    "url": "https://i.imgflip.com/gk5el.jpg"
+  },
+  "07_distracted_boyfriend": {
+    "file": "07_distracted_boyfriend.jpg",
+    "source": "imgflip:Distracted Boyfriend",
+    "url": "https://i.imgflip.com/1ur9b0.jpg"
+  },
+  "08_buff_doge_cheems": {
+    "file": "08_buff_doge_cheems.png",
+    "source": "imgflip:Buff Doge vs. Cheems",
+    "url": "https://i.imgflip.com/43a45p.png"
+  },
+  "09_two_buttons": {
+    "file": "09_two_buttons.jpg",
+    "source": "imgflip:Two Buttons",
+    "url": "https://i.imgflip.com/1g8my4.jpg"
+  },
+  "10_woman_yelling_cat": {
+    "file": "10_woman_yelling_cat.jpg",
+    "source": "imgflip:Woman Yelling At Cat",
+    "url": "https://i.imgflip.com/345v97.jpg"
+  },
+  "11_expanding_brain": {
+    "file": "11_expanding_brain.jpg",
+    "source": "imgflip:Expanding Brain",
+    "url": "https://i.imgflip.com/1jwhww.jpg"
+  },
+  "12_surprised_pikachu": {
+    "file": "12_surprised_pikachu.jpg",
+    "source": "imgflip:Surprised Pikachu",
+    "url": "https://i.imgflip.com/2kbn1e.jpg"
+  },
+  "13_roll_safe": {
+    "file": "13_roll_safe.jpg",
+    "source": "imgflip:Roll Safe Think About It",
+    "url": "https://i.imgflip.com/1h7in3.jpg"
+  },
+  "14_stonks": {
+    "file": "14_stonks.jpg",
+    "source": "memegen:stonks",
+    "url": "https://api.memegen.link/images/stonks.jpg"
+  },
+  "15_uno_draw_25": {
+    "file": "15_uno_draw_25.jpg",
+    "source": "imgflip:UNO Draw 25 Cards",
+    "url": "https://i.imgflip.com/3lmzyx.jpg"
+  },
+  "16_success_kid": {
+    "file": "16_success_kid.jpg",
+    "source": "memegen:success",
+    "url": "https://api.memegen.link/images/success.jpg"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "timestamp_utc": "2026-12-27T01:23:33.373686+00:00",
+  "input_avg_jpeg_kb": 127.4,
+  "startup": {
+    "wall_ready_s": 2.2,
+    "internal_init_warmup_ms": 454.12,
+    "warmup_ms": 125.42,
+    "target_s": 5.0,
+    "met": true
+  },
+  "analyze_e2e_ms": {
+    "n": 20,
+    "median": 165.74,
+    "p95": 177.33,
+    "mean": 163.64,
+    "min": 142.27,
+    "max": 178.5,
+    "target_median_ms": 500.0,
+    "target_p95_ms": 800.0,
+    "met_median": true,
+    "met_p95": true
+  },
+  "model_only_ms": {
+    "median": 114.54,
+    "p95": 117.58,
+    "target_ms": 300.0,
+    "met": true
+  },
+  "stage_breakdown_median_ms": {
+    "decode_ms": 20.06,
+    "model_ms": 114.54,
+    "draw_ms": 10.32
+  },
+  "submit_report_ms": {
+    "n": 20,
+    "median": 5.69,
+    "p95": 17.75,
+    "target_ms": 150.0,
+    "met": true
+  },
+  "map_5000_reports": {
+    "db_rows": 5020,
+    "viewport_markers_returned": 3041,
+    "api_e2e_median_ms": 143.42,
+    "api_e2e_p95_ms": 184.2,
+    "sqlite_query_median_ms": 44.28,
+    "browser_paint": {
+      "app_first_paint_ms": 361.13,
+      "map_5k_cluster_render_ms": 583.67,
+      "combined_first_paint_ms": 944.8,
+      "controls_summary": "2666 in view (44.34 ms)",
+      "target_ms": 1500.0,
+      "met": true
+    }
+  },
+  "frontend_bundle": {
+    "files": [
+      {
+        "name": "index-B4JzHORv.js",
+        "raw_kb": 112.34,
+        "gzip_kb": 36.57
+      },
+      {
+        "name": "index-CBvPONdZ.css",
+        "raw_kb": 23.47,
+        "gzip_kb": 8.48
+      },
+      {
+        "name": "leaflet-CN-MMHnt.js",
+        "raw_kb": 179.74,
+        "gzip_kb": 50.41
+      },
+      {
+        "name": "vendor-BRnhmgIC.js",
+        "raw_kb": 138.31,
+        "gzip_kb": 44.24
+      }
+    ],
+    "total_raw_kb": 453.85,
+    "total_gzip_kb": 139.7,
+    "target_kb": 400.0,
+    "met": true
+  }
+}
